@@ -1,0 +1,19 @@
+{
+    "name": "extra/uno-youtube-video",
+    "description": "YouTube Gallery extension for UNO PIM (test task)",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Extra\\YouTubeVideo\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extra\\YouTubeVideo\\YouTubeVideoServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

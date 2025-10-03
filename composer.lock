@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e51b5c72c79cc1a930860e49daedeba",
+    "content-hash": "e23c8aee2e29f16276dd162bb276603a",
     "packages": [
         {
             "name": "astrotomic/laravel-translatable",
@@ -1617,6 +1617,32 @@
                 "source": "https://github.com/darylldoyle/svg-sanitizer/tree/0.22.0"
             },
             "time": "2025-08-12T10:13:48+00:00"
+        },
+        {
+            "name": "extra/uno-youtube-video",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "packages/Extra/YouTubeVideo",
+                "reference": "0b021253562e346853e2dedceb69ddd8f6ba355d"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Extra\\YouTubeVideo\\YouTubeVideoServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Extra\\YouTubeVideo\\": "src/"
+                }
+            },
+            "description": "YouTube Gallery extension for UNO PIM (test task)",
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "ezyang/htmlpurifier",
@@ -14355,7 +14381,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "extra/uno-youtube-video": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
@@ -14369,6 +14397,6 @@
         "ext-pdo_mysql": "*",
         "ext-tokenizer": "*"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "plugin-api-version": "2.6.0"
 }
